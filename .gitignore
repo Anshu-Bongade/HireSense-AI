@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Uploads & Vector DB
+server/uploads/
+ai-service/chroma_db/
+
+# Build outputs
+client/dist/
+client/build/
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
